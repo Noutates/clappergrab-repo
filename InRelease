@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: opencode
+Label: ClapperGrab
+Suite: stable
+Version: 1.0
+Architectures: iphoneos-arm64
+Components: main
+Description: ClapperGrab repo
+MD5Sum:
+ f603bc68f76d5da804e293a7799426ce 318 Packages
+ 69a3ba0f59d193a13faa1d94bba6a5f3 257 Packages.gz
+SHA256:
+ 419b0bd38411f5ae9c34a49d82ffa4342d93e0a025ecd55ab14ba33632fc5180 318 Packages
+ 7901ce81d13aabd0e8df73c9a774be2d3c91ec4950d0d6ff932645f3e5753919 257 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEj3Jq5l13ItT4Nnx2IYkGKyGdpOcFAmssRuMACgkQIYkGKyGd
+pOehggwA0OuZP8MSOd7PUy3G8ruOmDmoXkClNYAHXrQlHQdkyO92UPf0DG41yz9/
+szPPyAd19Bs51NkfC+TKUq+tV4YzjfP6rh4ajiYMvfL5EpO1qlHn90QDcuxUS0eB
+wUOeSDk1FBADftYYT8Z7sqK88b89mpFft9shiEi9iLHRQ+NNArHLnaowTGqlV6l7
+/ZQdoL+IzUSPeAglXiz/aDT25g3KjLd1je4+Zbi9RpbDvuidTz8uHGx4b/3sufS5
+NB/1e9rnKqzjFIucLE/DoDupo7mFqEREWbKOo6pkQ+XiniR8BKt1fIOPZr7ImZhJ
+aFxCJVPQqfTwVbOPaFqAhTBI0czbvqGaGmoLR9thBCyzO6r82okffRWCvHx9vq5L
+yo93GKQLSZoRinpNPHTvmQTw7016Lz1aB8DQ0nJA7ai8wR19A1DpLhhINygaXOo3
+Jcy76cjoMMYlbAwCZrtMllrKz4OVAJVVJXqDzodCB4n8TZFBdQl4hIo37xI1196S
+cu2gpfnn
+=hX5N
+-----END PGP SIGNATURE-----
