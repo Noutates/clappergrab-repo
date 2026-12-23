@@ -1,8 +1,8 @@
 Package: com.opencode.clappergrab
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Name: ClapperGrab
 Description: Captures Clapper API auth (token, x-fm-st, dgw, device)
-Filename: com.opencode.clappergrab_1.0.0_iphoneos-arm64.deb
-Size: 17116
-SHA256: a69f6159291cef1f4c193fd7b46545e78f3217b5fb2cf145b4fec32d3dac06f3
+Filename: com.opencode.clappergrab_1.0.1_iphoneos-arm64.deb
+Size: 17128
+SHA256: 4cc0155ac3c0746ca85e60a2ae77b052c50a14ea6d6c4b854f828082827909a6
